@@ -3,6 +3,7 @@ Based on observations and user feedback, the active areas of development and are
 The topic list here is an agenda item in [the weekly call](https://github.com/interuss/tsc#calendars-and-meetings).
 
 1. DSS performance improvements
+    1. Benchmark tool to evaluate performance in a representative, standard way
     1. Benchmark / load test patterns to represent actual customer usage to sufficiently high fidelity
     1. Optimizations
     1. Characterization of performance envelope
