@@ -5,8 +5,8 @@ The topic list here is an agenda item in [the weekly call](https://github.com/in
 1. DSS performance improvements
     1. Benchmark tool to evaluate performance in a representative, standard way
     1. Benchmark / load test patterns to represent actual customer usage to sufficiently high fidelity
-    1. Optimizations
     1. Characterization of performance envelope
+    1. Release
 1. DSS [application-level consensus](https://github.com/interuss/tsc/blob/main/investigations/crdb_migration/DSS%20Application-level%20consensus.pdf) mechanism implementation ([overview](https://github.com/interuss/dss/tree/master/pkg/raftstore#raftstore))
 1. Automated testing execution speedup (parallelization of test scenarios)
 1. Automated test suites for U-space services verification
