@@ -7,6 +7,7 @@ The topic list here is an agenda item in [the weekly call](https://github.com/in
 1. DSS performance improvements
     1. Standard benchmark / load test patterns to represent actual customer usage to sufficiently high fidelity
     1. Characterization of performance envelope
+    1. [Connection pool size](https://github.com/interuss/dss/issues/1583)
 1. Automated testing execution speedup (parallelization of test scenarios)
 1. Automated test suites for U-space services verification
 
