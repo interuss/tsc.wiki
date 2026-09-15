@@ -9,7 +9,6 @@ The topic list here is an agenda item in [the weekly call](https://github.com/in
     1. Characterization of performance envelope
     1. [Connection pool size](https://github.com/interuss/dss/issues/1583)
 1. Automated testing execution speedup (parallelization of test scenarios)
-1. Automated test suites for U-space services verification
 
-First-time contributions awaiting action:
-* [dss#1640](https://github.com/interuss/dss/pull/1640)
+Non-Issue support request:
+* [Duplicate points in adjacent circular flights](https://interuss.slack.com/archives/C05UVBHKQ0G/p1789460024432349)
