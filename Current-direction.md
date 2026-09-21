@@ -5,10 +5,7 @@ The topic list here is an agenda item in [the weekly call](https://github.com/in
 1. DSS [application-level consensus](https://github.com/interuss/tsc/blob/main/investigations/crdb_migration/DSS%20Application-level%20consensus.pdf) mechanism implementation ([overview](https://github.com/interuss/dss/tree/master/pkg/raftstore#raftstore))
     1. [Design document](https://github.com/interuss/dss/issues/1639)
 1. DSS performance improvements
-    1. Standard benchmark / load test patterns to represent actual customer usage to sufficiently high fidelity
+    1. [Standard benchmark / load test patterns to represent actual customer usage to sufficiently high fidelity](https://github.com/interuss/monitoring/issues/1724)
     1. Characterization of performance envelope
     1. [Connection pool size](https://github.com/interuss/dss/issues/1583)
 1. Automated testing execution speedup (parallelization of test scenarios)
-
-Non-Issue support request:
-* [Duplicate points in adjacent circular flights](https://interuss.slack.com/archives/C05UVBHKQ0G/p1789460024432349)
