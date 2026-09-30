@@ -3,7 +3,6 @@ Based on observations and user feedback, the active areas of development and are
 The topic list here is an agenda item in [the weekly call](https://github.com/interuss/tsc#calendars-and-meetings).
 
 1. DSS [application-level consensus](https://github.com/interuss/tsc/blob/main/investigations/crdb_migration/DSS%20Application-level%20consensus.pdf) mechanism implementation ([overview](https://github.com/interuss/dss/tree/master/pkg/raftstore#raftstore))
-    1. [Gate 0: Functional practicability](https://github.com/interuss/dss/issues/1463)
     1. [Gate 1: Performance fitness](https://github.com/interuss/dss/issues/1708)
     1. [Design document](https://github.com/interuss/dss/issues/1639) (awaiting review)
 1. DSS performance improvements
