@@ -6,10 +6,9 @@ The topic list here is an agenda item in [the weekly call](https://github.com/in
     1. [Gate 1: Performance fitness](https://github.com/interuss/dss/issues/1708)
     1. [Design document](https://github.com/interuss/dss/issues/1639) (awaiting review)
 1. DSS performance improvements
-    1. [Evict behavior](https://github.com/interuss/dss/issues/1717)
-    1. Deployment configurability: [resources](https://github.com/interuss/dss/issues/1731), [liveness probe](https://github.com/interuss/dss/issues/1732)
-    1. [Standard benchmark / load test patterns to represent actual customer usage to sufficiently high fidelity](https://github.com/interuss/monitoring/issues/1724) (complete)
-    1. Characterization of performance envelope
+    1. [Evict behavior](https://github.com/interuss/dss/issues/1717) (release candidate available)
+    1. Deployment configurability: [resources](https://github.com/interuss/dss/issues/1731)
+    1. Characterization of performance envelope with [standard benchmark / load test patterns to represent actual customer usage](https://github.com/interuss/monitoring/tree/main/monitoring/benchmarker/configurations/interuss/scd)
     1. [Connection pool size](https://github.com/interuss/dss/issues/1583)
 1. [Automated testing execution speedup](https://github.com/interuss/monitoring/issues/1458) (parallelization of test scenarios)
     1. MVP complete: f3548_21 can run two participant-pairs tests in parallel (see f3548_self_contained)
