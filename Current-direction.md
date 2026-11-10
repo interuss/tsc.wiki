@@ -12,5 +12,5 @@ The topic list here is an agenda item in [the weekly call](https://github.com/in
     1. Characterization of performance envelope with [standard benchmark / load test patterns to represent actual customer usage](https://github.com/interuss/monitoring/tree/main/monitoring/benchmarker/configurations/interuss/scd)
     1. [Connection pool size](https://github.com/interuss/dss/issues/1583)
 1. [Automated testing execution speedup](https://github.com/interuss/monitoring/issues/1458) (parallelization of test scenarios)
-    1. MVP complete: f3548_21 can run two participant-pairs tests in parallel (see f3548_self_contained)
-    1. Nearing completion: Upgrade of f3548_21 to be more parallel-focused
+    1. Code-complete: f3548_21 can run most tests in parallel, including two participant-pair tests (see f3548_self_contained)
+    1. Nearing completion: Propagating parallelization to all configurations in repo
