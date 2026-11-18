@@ -4,7 +4,7 @@ The topic list here is an agenda item in [the weekly call](https://github.com/in
 
 1. DSS [application-level consensus](https://github.com/interuss/tsc/blob/main/investigations/crdb_migration/DSS%20Application-level%20consensus.pdf) mechanism implementation ([overview](https://github.com/interuss/dss/tree/master/pkg/raftstore#raftstore))
     1. [MVP release v0.25.0 preparation](https://github.com/interuss/dss/issues/1741) - Target week of November 23
-    1. [Design document](https://github.com/interuss/dss/issues/1639) (awaiting review)
+    1. [Design document](https://github.com/interuss/dss/issues/1639) (reviewing feedback)
 1. DSS performance improvements
     1. [Evict behavior](https://github.com/interuss/dss/issues/1717), [also echoed here](https://github.com/interuss/dss/issues/1813), especially as it relates to [SCD-NetRID interactions](https://github.com/interuss/dss/issues/1730) ([v0.24.0](https://github.com/interuss/dss/issues/1975) in preparation)
     1. CockroachDB usability optimizations: [split SCD/RID ranges](https://github.com/interuss/dss/issues/1833), [leaseholder visibility](https://github.com/interuss/dss/issues/1834)
