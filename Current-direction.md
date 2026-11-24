@@ -6,8 +6,6 @@ The topic list here is an agenda item in [the weekly call](https://github.com/in
     1. [MVP release v0.25.0 preparation](https://github.com/interuss/dss/issues/1741) - Target week of November 23
     1. [Design document](https://github.com/interuss/dss/issues/1639) (reviewing feedback)
 1. DSS performance improvements
-    1. [Evict behavior](https://github.com/interuss/dss/issues/1717), [also echoed here](https://github.com/interuss/dss/issues/1813), especially as it relates to [SCD-NetRID interactions](https://github.com/interuss/dss/issues/1730) ([v0.24.0](https://github.com/interuss/dss/issues/1975) in preparation)
-    1. CockroachDB usability optimizations: [split SCD/RID ranges](https://github.com/interuss/dss/issues/1833), [leaseholder visibility](https://github.com/interuss/dss/issues/1834)
     1. Characterization of performance envelope with [standard benchmark / load test patterns to represent actual customer usage](https://github.com/interuss/monitoring/tree/main/monitoring/benchmarker/configurations/interuss/scd)
     1. [Connection pool size](https://github.com/interuss/dss/issues/1583)
 1. [Automated testing execution speedup](https://github.com/interuss/monitoring/issues/1458) (parallelization of test scenarios)
