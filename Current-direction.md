@@ -8,3 +8,4 @@ The topic list here is an agenda item in [the weekly call](https://github.com/in
 1. DSS performance improvements
     1. Characterization of performance envelope with [standard benchmark / load test patterns to represent actual customer usage](https://github.com/interuss/monitoring/tree/main/monitoring/benchmarker/configurations/interuss/scd)
     1. [Connection pool size](https://github.com/interuss/dss/issues/1583)
+1. [User documentation by deployment journey](https://github.com/interuss/dss/issues/2125)
